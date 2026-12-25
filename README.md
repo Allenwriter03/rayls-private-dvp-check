@@ -2,7 +2,7 @@
 
 Supporting files for the article **"How can two banks settle tokenized assets on-chain without revealing their balances to each other?"** by allenwriter03.
 
-Article: MEDIUM LINK
+Article: https://medium.com/@allenwriter03/how-can-two-banks-settle-tokenized-assets-on-chain-without-revealing-their-balances-to-each-other-cb7c3c847adf
 
 Both scripts are read-only. They use the Python 3 standard library only, need no wallet, and sign or send nothing. Every raw response is saved as a JSON snapshot, and its SHA-256 is printed at the end of the output file.
 
