@@ -1,0 +1,53 @@
+EnygmaDvp check on the Rayls Public Chain testnet
+run at 2026-12-24 07:49 UTC
+   chain ID 7295799 (matches 7295799), pinned to block 30,023,717 (2026-12-24 07:49:59 UTC)
+
+A. ACTIVITY OF EACH EnygmaDvp CONTRACT (all time, from the explorer)
+   EnygmaDvp (live, used by the vaults) 0x7eC57A8F97B636a4B54633df826b2A4311018996
+      transactions sent to it: 12; events read: 6 (1 pages); first 2026-10-28, latest 2026-10-28
+         RoleGranted: 4
+         RoleRevoked: 2
+   EnygmaDvp (second deployment) 0xF8B11Cdf9bC48F3308baf2CA8B2e812b8F5c8fD6
+      transactions sent to it: 15; events read: 6 (1 pages); first 2026-12-21, latest 2026-12-21
+         RoleGranted: 4
+         RoleRevoked: 2
+   EnygmaDvp (third deployment) 0xF99d0E8b74cf0cAFa47d0Bb37FC4d25C3773BE19
+      transactions sent to it: 15; events read: 6 (1 pages); first 2026-11-03, latest 2026-11-03
+         RoleGranted: 4
+         RoleRevoked: 2
+
+B. SWAP SETTINGS ON THE LIVE CONTRACT (pinned block)
+   MIN_SWAP_DURATION() = 900 seconds (0.2 hours, 0.01 days)
+   MAX_SWAP_DURATION() = 2,592,000 seconds (720.0 hours, 30.00 days)
+
+C. WHAT A SWAP WOULD PUBLISH: event fields in the live contract's verified ABI
+   verified: True, name: EnygmaDvp, compiler: v0.8.28+commit.7893614a
+   SwapInitiated: swapId (uint256, indexed), commitA (uint256, indexed), commitB (uint256, indexed), deadline (uint256)
+      address or amount fields: none
+   Settled: receiptId1 (uint256, indexed), receiptId2 (uint256, indexed)
+      address or amount fields: none
+   SwapTimedOut: pendingReceiptId (uint256, indexed)
+      address or amount fields: none
+   CoinLocked: assetId (uint256, indexed), treeNumber (uint256, indexed), nullifier (uint256, indexed)
+      address or amount fields: none
+   CoinUnlocked: assetId (uint256, indexed), treeNumber (uint256, indexed), nullifier (uint256, indexed)
+      address or amount fields: none
+   Payment: vaultId (uint256, indexed), commitment (uint256, indexed), ctxt (bytes), encTxData (bytes)
+      address or amount fields: none
+   swap-related functions: MAX_SWAP_DURATION, MIN_SWAP_DURATION, claimSwapTimeout, exchange, exchangeOnGroupPair, isRegisteredSwapGroupPair, isValidExchangeGroupPair, isValidSwapGroupPair, registerExchangeGroupPair, registerSwapGroupPair, registerVaultSwapPair, submitPartialSettlement, swap, swapOnGroupPair
+
+D. NEWEST SWAP EVENTS ON ANY OF THE THREE CONTRACTS
+   none: no SwapInitiated, Settled or SwapTimedOut event has been emitted by any of the three contracts
+
+SNAPSHOT FILES (SHA-256)
+   dbc1bc6a7480bbe61bc5603da333f92b7de5a5600e5db5107c6668d1bcf2d425  snapshot_dvp/001_rpc_eth_chainId.json
+   18e556b36f98b5b0d826c7b7ec2ed934ee749b2ef643015027143b02fdeba8dd  snapshot_dvp/002_rpc_eth_getBlockByNumber.json
+   a91aa4261dc813878a5407e401482077f46953d8b5d31eba751f293809ca6007  snapshot_dvp/003_counters_0x7eC57A.json
+   f76c88070de1debafee36af6dae0bc9de3134dcfd49a6a59451361120e09dac0  snapshot_dvp/004_logs_0x7eC57A_p01.json
+   b1a099039c6be43c2cb6b2c1493d53d280c348fa3c217c45bc8d5f2e93f4e754  snapshot_dvp/005_counters_0xF8B11C.json
+   c474ab52cb4489b09ad7aad4c0171bdba5e1b1f8519669cf1da68c7b8ec62b9f  snapshot_dvp/006_logs_0xF8B11C_p01.json
+   c69a7e4b79d76d460c38a294904c52934d0720587c8aff8a17ccc294ef774a10  snapshot_dvp/007_counters_0xF99d0E.json
+   48d95f5212c55bdad7dae1b6bb7a1a2cb5a85d40753870d4618e7aa7c4949ab4  snapshot_dvp/008_logs_0xF99d0E_p01.json
+   ab82de04091269a4d99fe1d9e095d245fb17ce5667610491fb475afe62214db4  snapshot_dvp/009_rpc_eth_call.json
+   e15452933f8efcdbb2c3187d2a3be3ab9d080536d102f4b8ac9509de1fd8f2fc  snapshot_dvp/010_rpc_eth_call.json
+   6f56f663c2a0b706c78703864e8679d758ab27a4e0815612f99723abc1933c55  snapshot_dvp/011_live_contract_abi.json
