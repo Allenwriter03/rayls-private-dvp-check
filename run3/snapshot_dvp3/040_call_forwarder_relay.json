@@ -1,0 +1,10 @@
+{
+ "url": "https://testnet-rpc.rayls.com",
+ "body": "{\"jsonrpc\": \"2.0\", \"id\": 1, \"method\": \"eth_call\", \"params\": [{\"to\": \"0xeb3aa5e1e20e29c73148909d8582a41a32d68046\", \"data\": \"0xb59589d1\"}, \"0x1cda1bd\"]}",
+ "response": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": "0x00000000000000000000000057029f958917c80db8cce0ab02d380fe9778b6c3"
+ },
+ "error": null
+}

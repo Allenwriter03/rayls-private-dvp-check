@@ -1,0 +1,162 @@
+Take-back controls and swap contract state, Rayls Public Chain testnet
+run at 2026-12-25 18:48 UTC
+   chain ID 7295799 (matches 7295799), pinned to block 30,253,501 (2026-12-25 18:48:44 UTC)
+
+A. THE 10 TRANSACTIONS
+   Swap 1 offer (@wallet_101)
+      tx 0x2c4751ea5a28289cb16b9b44ffe52cc8f90a296ae2ebc31ca1c82cf151a127bd
+      status ok / success, block 29960376, 2026-12-23T22:11:55.000000Z
+      from 0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8 to 0x57029f958917C80Db8cce0ab02d380fE9778B6c3 (EnygmaRelay)
+      events: EncryptedNote x6, Commitment x2, PriceUsed x1, CoinLocked x1, Offered x1, Nullifier x1, Transfer x1, FeeSettled x1
+      Offered commitB 779431048970780330232669..., deadline 1798150140
+      FeeSettled: total 126.96 RLS = relayer 110.40 + treasury 16.56
+      token transfer: 0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8 -> 0x71AF09966CBED4434ccA97c40Fa38B8083548B95: 16.56 RLS
+      @wallet_101 0x7d1c...ad69 appears 0 times in this record
+      @z 0xb1a5...8d79 appears 0 times in this record
+   Swap 2 offer (@wallet_101)
+      tx 0x7b2fdfed45949a97a93e658d3d9b15bca1d56b1f95c0195cd41f054a67050126
+      status ok / success, block 29960556, 2026-12-23T22:13:34.000000Z
+      from 0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8 to 0x57029f958917C80Db8cce0ab02d380fE9778B6c3 (EnygmaRelay)
+      events: EncryptedNote x6, Commitment x2, PriceUsed x1, CoinLocked x1, Offered x1, Nullifier x1, Transfer x1, FeeSettled x1
+      Offered commitB 363232883025476797354649..., deadline 1798150320
+      FeeSettled: total 126.96 RLS = relayer 110.40 + treasury 16.56
+      token transfer: 0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8 -> 0x71AF09966CBED4434ccA97c40Fa38B8083548B95: 16.56 RLS
+      @wallet_101 0x7d1c...ad69 appears 0 times in this record
+      @z 0xb1a5...8d79 appears 0 times in this record
+   Swap 2 settlement (@z)
+      tx 0xe3d77b6d0df8fb554a1a0af2abac639ab6525594e014e9224f788d4cf62099f7
+      status ok / success, block 29960988, 2026-12-23T22:17:30.000000Z
+      from 0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8 to 0x57029f958917C80Db8cce0ab02d380fE9778B6c3 (EnygmaRelay)
+      events: Commitment x6, Nullifier x3, EncryptedNote x3, PriceUsed x1, CoinUnlocked x1, Settled x1, Transfer x1, FeeSettled x1
+      Settled commitB 363232883025476797354649...
+      FeeSettled: total 154.56 RLS = relayer 134.40 + treasury 20.16
+      token transfer: 0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8 -> 0x71AF09966CBED4434ccA97c40Fa38B8083548B95: 20.16 RLS
+      @wallet_101 0x7d1c...ad69 appears 0 times in this record
+      @z 0xb1a5...8d79 appears 0 times in this record
+   Swap 1 settlement (@z)
+      tx 0xe4820eb103c9e3fca177e7355ea5addcaeaa73c5509d64d110d0d2f8faa784ad
+      status ok / success, block 29961194, 2026-12-23T22:19:23.000000Z
+      from 0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8 to 0x57029f958917C80Db8cce0ab02d380fE9778B6c3 (EnygmaRelay)
+      events: Commitment x6, Nullifier x3, EncryptedNote x3, PriceUsed x1, CoinUnlocked x1, Settled x1, Transfer x1, FeeSettled x1
+      Settled commitB 779431048970780330232669...
+      FeeSettled: total 154.56 RLS = relayer 134.40 + treasury 20.16
+      token transfer: 0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8 -> 0x71AF09966CBED4434ccA97c40Fa38B8083548B95: 20.16 RLS
+      @wallet_101 0x7d1c...ad69 appears 0 times in this record
+      @z 0xb1a5...8d79 appears 0 times in this record
+   Note split before swap 1 (@wallet_101)
+      tx 0xe40a8823950463f9fda9ab0d8d2531d8bf55289802744be6f8d87ee105bfa009
+      status ok / success, block 29960286, 2026-12-23T22:11:06.000000Z
+      from 0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8 to 0x57029f958917C80Db8cce0ab02d380fE9778B6c3 (EnygmaRelay)
+      events: Commitment x4, EncryptedNote x4, Nullifier x2, PriceUsed x1, Transfer x1, FeeSettled x1
+      FeeSettled: total 154.56 RLS = relayer 134.40 + treasury 20.16
+      token transfer: 0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8 -> 0x71AF09966CBED4434ccA97c40Fa38B8083548B95: 20.16 RLS
+      @wallet_101 0x7d1c...ad69 appears 0 times in this record
+      @z 0xb1a5...8d79 appears 0 times in this record
+   Note split before control 1 (@wallet_101)
+      tx 0x5c778680e9d53f2f8c0a88de9fd88f8b68f4fcd2511d66b78c95dea2cae38675
+      status ok / success, block 30118901, 2026-12-24T22:18:39.000000Z
+      from 0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8 to 0x57029f958917C80Db8cce0ab02d380fE9778B6c3 (EnygmaRelay)
+      events: Transfer x3, Commitment x2, EncryptedNote x2, PriceUsed x1, Nullifier x1, FeePaidOut x1, FeeSettled x1
+      FeeSettled: total 82.80 RLS = relayer 72.00 + treasury 10.80
+      token transfer: 0x9C5Ad5e5Ea5b5910E7fD1E1CC7b70ce0e4bF06c2 -> 0x57029f958917C80Db8cce0ab02d380fE9778B6c3: 82.80 RLS
+      token transfer: 0x57029f958917C80Db8cce0ab02d380fE9778B6c3 -> 0x71AF09966CBED4434ccA97c40Fa38B8083548B95: 10.80 RLS
+      token transfer: 0x57029f958917C80Db8cce0ab02d380fE9778B6c3 -> 0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8: 72.00 RLS
+      @wallet_101 0x7d1c...ad69 appears 0 times in this record
+      @z 0xb1a5...8d79 appears 0 times in this record
+   Control 1 offer (@wallet_101)
+      tx 0xfb254f29e01429ce87fb82b0b0b0b3ff00339ad455f6aa1d5f177d994e8acf25
+      status ok / success, block 30119021, 2026-12-24T22:19:44.000000Z
+      from 0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8 to 0x57029f958917C80Db8cce0ab02d380fE9778B6c3 (EnygmaRelay)
+      events: EncryptedNote x6, Commitment x2, PriceUsed x1, CoinLocked x1, Offered x1, Nullifier x1, Transfer x1, FeeSettled x1
+      Offered commitB 786327866910676414772566..., deadline 1798236780
+      FeeSettled: total 126.96 RLS = relayer 110.40 + treasury 16.56
+      token transfer: 0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8 -> 0x71AF09966CBED4434ccA97c40Fa38B8083548B95: 16.56 RLS
+      @wallet_101 0x7d1c...ad69 appears 0 times in this record
+      @z 0xb1a5...8d79 appears 0 times in this record
+   Control 1 take-back (@wallet_101)
+      tx 0x1d8b53ecb611ef68cb01706c7d8e13491ff2747bd11d7216bb801d542fe55a69
+      status ok / success, block 30119678, 2026-12-24T22:25:43.000000Z
+      from 0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8 to 0x57029f958917C80Db8cce0ab02d380fE9778B6c3 (EnygmaRelay)
+      events: Commitment x3, Nullifier x2, EncryptedNote x2, PriceUsed x1, CoinUnlocked x1, Reclaimed x1, Transfer x1, FeeSettled x1
+      Reclaimed commitB 786327866910676414772566...
+      FeeSettled: total 110.40 RLS = relayer 96.00 + treasury 14.40
+      token transfer: 0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8 -> 0x71AF09966CBED4434ccA97c40Fa38B8083548B95: 14.40 RLS
+      @wallet_101 0x7d1c...ad69 appears 0 times in this record
+      @z 0xb1a5...8d79 appears 0 times in this record
+   Control 2 offer (@z)
+      tx 0x3ba6cea25387ba8767dfc35a6d306448ebc479cfb0539b14cb0a41f4ac30d0c8
+      status ok / success, block 30136300, 2026-12-25T00:57:14.000000Z
+      from 0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8 to 0x57029f958917C80Db8cce0ab02d380fE9778B6c3 (EnygmaRelay)
+      events: EncryptedNote x6, Commitment x2, PriceUsed x1, CoinLocked x1, Offered x1, Nullifier x1, Transfer x1, FeeSettled x1
+      Offered commitB 927692216889344065242091..., deadline 1798246380
+      FeeSettled: total 126.96 RLS = relayer 110.40 + treasury 16.56
+      token transfer: 0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8 -> 0x71AF09966CBED4434ccA97c40Fa38B8083548B95: 16.56 RLS
+      @wallet_101 0x7d1c...ad69 appears 0 times in this record
+      @z 0xb1a5...8d79 appears 0 times in this record
+   Control 2 take-back (@z)
+      tx 0x51cfc2651cfe1d7548b767597db097c5e4d837ed916f6dc74e21e9b46dadd1ef
+      status ok / success, block 30137203, 2026-12-25T01:05:28.000000Z
+      from 0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8 to 0x57029f958917C80Db8cce0ab02d380fE9778B6c3 (EnygmaRelay)
+      events: Commitment x3, Nullifier x2, EncryptedNote x2, PriceUsed x1, CoinUnlocked x1, Reclaimed x1, Transfer x1, FeeSettled x1
+      Reclaimed commitB 927692216889344065242091...
+      FeeSettled: total 110.40 RLS = relayer 96.00 + treasury 14.40
+      token transfer: 0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8 -> 0x71AF09966CBED4434ccA97c40Fa38B8083548B95: 14.40 RLS
+      @wallet_101 0x7d1c...ad69 appears 0 times in this record
+      @z 0xb1a5...8d79 appears 0 times in this record
+
+B. MATCHING OFFERS TO HOW THEY CLOSED
+   Swap 1 offer (@wallet_101): commitB 779431048970780330232669... -> Settled
+   Swap 2 offer (@wallet_101): commitB 363232883025476797354649... -> Settled
+   Control 1 offer (@wallet_101): commitB 786327866910676414772566... -> Reclaimed
+   Control 2 offer (@z): commitB 927692216889344065242091... -> Reclaimed
+
+C. RelayedPrivateSwaps STATE AT THE PINNED BLOCK
+   closed(commitB of Swap 1 offer (@wallet_101)) = True
+   closed(commitB of Swap 2 offer (@wallet_101)) = True
+   closed(commitB of Control 1 offer (@wallet_101)) = True
+   closed(commitB of Control 2 offer (@z)) = True
+   MIN_DURATION() = 300 seconds (5 minutes)
+   NO_DEADLINE() = 2^256 - 1 (an offer may stay open until taken back)
+   FORWARDER() = 0xeb3aa5e1e20e29c73148909d8582a41a32d68046; its relay() = 0x57029f958917c80db8cce0ab02d380fe9778b6c3 (matches EnygmaRelay 0x57029f958917C80Db8cce0ab02d380fE9778B6c3)
+
+SNAPSHOT FILES (SHA-256)
+   dbc1bc6a7480bbe61bc5603da333f92b7de5a5600e5db5107c6668d1bcf2d425  snapshot_dvp3/001_rpc_eth_chainId.json
+   afcbc40bd3d873874d3e953b813c238f7b52ad3889298cac925a1d03a4af8878  snapshot_dvp3/002_rpc_eth_getBlockByNumber.json
+   050efa8f3292149728040c223f345eb6099ce5eccad95cc7dba3a9e529b95f03  snapshot_dvp3/003_tx_0x2c4751ea.json
+   4077aa1f9830d7dcb9175274b096ac9ecc38c61471a0b00a194dc3aad32625dd  snapshot_dvp3/004_logs_0x2c4751ea.json
+   59d445462fc7996263370e815ae2e0c04a564f4c3d2dcd514c7978f0dd0692a1  snapshot_dvp3/005_transfers_0x2c4751ea.json
+   4f2fa2d410806d31118ac1722cd970b20dfb4bc75bfc7cdfce68193c0e670600  snapshot_dvp3/006_tx_0x7b2fdfed.json
+   559afaa97b40bdccb08c898a870c7fca6e1618813cedf724923395269d0d2230  snapshot_dvp3/007_logs_0x7b2fdfed.json
+   47db91aaf73d0c7078694674a94b002622a55da0623389c5289c2959f8c0ae0d  snapshot_dvp3/008_transfers_0x7b2fdfed.json
+   13da5f4a1ca60d976e0522a8f392e242f593cd2dacf7ef46ae50ae5527c187b8  snapshot_dvp3/009_tx_0xe3d77b6d.json
+   d27a6e4111d99c8520383c31a724cb480ff20f9981586f3ff9b3d41a8dc8587a  snapshot_dvp3/010_logs_0xe3d77b6d.json
+   549eac272e47c0974414f7081362842f4f0290f82811493d6553326ebd617d33  snapshot_dvp3/011_transfers_0xe3d77b6d.json
+   83615c4bf34cef3ebea195f085387d9219bf2d7c28b5a49a94fc9e7cd9dc6cf6  snapshot_dvp3/012_tx_0xe4820eb1.json
+   76ec0524f8c83c12e8c80a699825fb69b88cff0016c1917c3eed65f84c4b7bff  snapshot_dvp3/013_logs_0xe4820eb1.json
+   6dbb891447f4fb7ffad9f7807db13f91c025360fdf5df67b9a24c915a7106f1c  snapshot_dvp3/014_transfers_0xe4820eb1.json
+   7aa812f20e93e08e248c5a23c7d01a400bdfb5d8053d788183241f359b3e2942  snapshot_dvp3/015_tx_0xe40a8823.json
+   9c8020d2cf248242c638ac21781704e4ac9d57f90bcc12c54e8dd5d9f38bf9b6  snapshot_dvp3/016_logs_0xe40a8823.json
+   5612c75f037ca0849487ba2fb6d13f48b2474e851ac9b1c4e9d30920ff30f4ee  snapshot_dvp3/017_transfers_0xe40a8823.json
+   4d7278efd236d4d191189fca150482dee54e0d45a64e589e692c4b70cc77b84b  snapshot_dvp3/018_tx_0x5c778680.json
+   11a9db6ee32c065f19ceea901ccb79b2758afc365edca99a13653dfe8215de4a  snapshot_dvp3/019_logs_0x5c778680.json
+   38e56699e39de25495291cecb6220030e945e9dd20ee6c6299b3c8e241a7d939  snapshot_dvp3/020_transfers_0x5c778680.json
+   1726ccda295e3a7660d968ae671d4ac309547f4deed3b2eadb3d20101f9f90ab  snapshot_dvp3/021_tx_0xfb254f29.json
+   02eabf40d389e789b230c2cd571099d7404232a40070245a7376396f3ed21bc3  snapshot_dvp3/022_logs_0xfb254f29.json
+   8f72e23ff354928e7c1607177077bde4f35cadba563ced4b2d60df377bbb74e6  snapshot_dvp3/023_transfers_0xfb254f29.json
+   eedde6de55ffad1eb166fb8e0ad9d99b87f212d7db6502fc60f9811a4c5e8f53  snapshot_dvp3/024_tx_0x1d8b53ec.json
+   4f0628be3d863fff986d53f952c49cdc16f075b724ea45790eb7e5e828296c75  snapshot_dvp3/025_logs_0x1d8b53ec.json
+   8b148b11310f2bdebf9330c78ce6cf7ecdfeb578023d1b321de2218b23dc95e8  snapshot_dvp3/026_transfers_0x1d8b53ec.json
+   1cc64b59929feaa220defdf0ad47e02a671929c3bea97cbc6a4e674cfe761b95  snapshot_dvp3/027_tx_0x3ba6cea2.json
+   2e441bbe01349d94df136385f4754fd7ca71b46623a2f4a05728e520d68142a3  snapshot_dvp3/028_logs_0x3ba6cea2.json
+   cd07d327df2fd30e88b10991dd7eb3e395bcab5d5336cd6c4c19bcbac8934792  snapshot_dvp3/029_transfers_0x3ba6cea2.json
+   a58cf08faabb9b9e47f66e59b0c7a7f079eb81ce7b73638ed2cb90d05476cff1  snapshot_dvp3/030_tx_0x51cfc265.json
+   81ba49071d5eedf6f203c7a62e5d2f356de9260aff94ce2c2d742dba8604d4c2  snapshot_dvp3/031_logs_0x51cfc265.json
+   688d4cbe24191857616572c4bf254bfb57886ade685137b36419910dc9a0e00c  snapshot_dvp3/032_transfers_0x51cfc265.json
+   9b12da20086a07325c464b7facdf339743749d645e7abf341a3770204e442521  snapshot_dvp3/033_call_closed_7794310489.json
+   487f21b90047a1e0eacede26c040a0c4a15a41d7778f2d80529f3ecc6dbbb1f5  snapshot_dvp3/034_call_closed_3632328830.json
+   a92ffeb90d64831da9913343de67a08494fb7cf77a7d39d4f44ce0344b4a743a  snapshot_dvp3/035_call_closed_7863278669.json
+   cbb4a55a30d0d829925ad7171e8cdf94df8757e66ca1e309c4fa4b354feb7082  snapshot_dvp3/036_call_closed_9276922168.json
+   7c6a078ef1bc109aad148a2437e6fd31a984a9c210ed4312b225f7b4f68e0c73  snapshot_dvp3/037_call_MIN_DURATION.json
+   14708d0f80fea7466342ca8295c1f6fce40dba85362ee7cb64a0e0a1114e1935  snapshot_dvp3/038_call_NO_DEADLINE.json
+   61f48910f5117b086571a4d098d45d238d266afcf2557e1bc9309d41d171a275  snapshot_dvp3/039_call_FORWARDER.json
+   9124d6e5363488f8225c4764b9a005b29bb5b1de689b13a4e50c37df78b9d420  snapshot_dvp3/040_call_forwarder_relay.json
