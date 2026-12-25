@@ -1,0 +1,540 @@
+{
+ "url": "https://testnet-explorer.rayls.com/api/v2/addresses/0xF8B11Cdf9bC48F3308baf2CA8B2e812b8F5c8fD6/logs",
+ "body": null,
+ "response": {
+  "items": [
+   {
+    "address": {
+     "ens_domain_name": null,
+     "hash": "0xF8B11Cdf9bC48F3308baf2CA8B2e812b8F5c8fD6",
+     "implementations": [],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": "EnygmaDvp",
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "block_hash": "0xc551fcc1f9446a4ec5f6457a09ddfed71397334211f9589e2c95a18e4cf10535",
+    "block_number": 29600073,
+    "block_timestamp": "2026-12-21T15:21:30.000000Z",
+    "data": "0x",
+    "decoded": {
+     "abi": {
+      "anonymous": false,
+      "inputs": [
+       {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "role",
+        "type": "bytes32"
+       },
+       {
+        "indexed": true,
+        "internalType": "address",
+        "name": "account",
+        "type": "address"
+       },
+       {
+        "indexed": true,
+        "internalType": "address",
+        "name": "sender",
+        "type": "address"
+       }
+      ],
+      "name": "RoleRevoked",
+      "type": "event"
+     },
+     "method_call": "RoleRevoked(bytes32 indexed role, address indexed account, address indexed sender)",
+     "method_id": "f6391f5c",
+     "parameters": [
+      {
+       "indexed": true,
+       "name": "role",
+       "type": "bytes32",
+       "value": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+       "indexed": true,
+       "name": "account",
+       "type": "address",
+       "value": "0x77B324fAF76c4f09a41CA3963E94b5A7289e59f8"
+      },
+      {
+       "indexed": true,
+       "name": "sender",
+       "type": "address",
+       "value": "0x77B324fAF76c4f09a41CA3963E94b5A7289e59f8"
+      }
+     ]
+    },
+    "index": 0,
+    "smart_contract": {
+     "ens_domain_name": null,
+     "hash": "0xF8B11Cdf9bC48F3308baf2CA8B2e812b8F5c8fD6",
+     "implementations": [],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": null,
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "topics": [
+     "0xf6391f5c32d9c69d2a47ea670b442974b53935d1edc7fd64eb21e047a839171b",
+     "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "0x00000000000000000000000077b324faf76c4f09a41ca3963e94b5a7289e59f8",
+     "0x00000000000000000000000077b324faf76c4f09a41ca3963e94b5a7289e59f8"
+    ],
+    "transaction_hash": "0x5cfdca9f985860b23c19eff6021501397379b74e37f889f99f56b487a41928b2"
+   },
+   {
+    "address": {
+     "ens_domain_name": null,
+     "hash": "0xF8B11Cdf9bC48F3308baf2CA8B2e812b8F5c8fD6",
+     "implementations": [],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": "EnygmaDvp",
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "block_hash": "0xc42a808d4f88ac512b03640b00be675d882ff4c26a25124a7e6c4eb1369f9e35",
+    "block_number": 29600064,
+    "block_timestamp": "2026-12-21T15:21:25.000000Z",
+    "data": "0x",
+    "decoded": {
+     "abi": {
+      "anonymous": false,
+      "inputs": [
+       {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "role",
+        "type": "bytes32"
+       },
+       {
+        "indexed": true,
+        "internalType": "address",
+        "name": "account",
+        "type": "address"
+       },
+       {
+        "indexed": true,
+        "internalType": "address",
+        "name": "sender",
+        "type": "address"
+       }
+      ],
+      "name": "RoleRevoked",
+      "type": "event"
+     },
+     "method_call": "RoleRevoked(bytes32 indexed role, address indexed account, address indexed sender)",
+     "method_id": "f6391f5c",
+     "parameters": [
+      {
+       "indexed": true,
+       "name": "role",
+       "type": "bytes32",
+       "value": "0xef9601d24635ad31384c7350515a0fc1278494eeac14501e1be3d265f369a3be"
+      },
+      {
+       "indexed": true,
+       "name": "account",
+       "type": "address",
+       "value": "0x77B324fAF76c4f09a41CA3963E94b5A7289e59f8"
+      },
+      {
+       "indexed": true,
+       "name": "sender",
+       "type": "address",
+       "value": "0x77B324fAF76c4f09a41CA3963E94b5A7289e59f8"
+      }
+     ]
+    },
+    "index": 0,
+    "smart_contract": {
+     "ens_domain_name": null,
+     "hash": "0xF8B11Cdf9bC48F3308baf2CA8B2e812b8F5c8fD6",
+     "implementations": [],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": null,
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "topics": [
+     "0xf6391f5c32d9c69d2a47ea670b442974b53935d1edc7fd64eb21e047a839171b",
+     "0xef9601d24635ad31384c7350515a0fc1278494eeac14501e1be3d265f369a3be",
+     "0x00000000000000000000000077b324faf76c4f09a41ca3963e94b5a7289e59f8",
+     "0x00000000000000000000000077b324faf76c4f09a41ca3963e94b5a7289e59f8"
+    ],
+    "transaction_hash": "0x48139d055befa7e47b180395ab30c605bfdf4aa23c5b08ed692e317753bc74ae"
+   },
+   {
+    "address": {
+     "ens_domain_name": null,
+     "hash": "0xF8B11Cdf9bC48F3308baf2CA8B2e812b8F5c8fD6",
+     "implementations": [],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": "EnygmaDvp",
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "block_hash": "0xccc9b5cccf5d44bbfd52f460ecb757aa3f9eb901cfc2bafbadb94735bf7a0e6a",
+    "block_number": 29600056,
+    "block_timestamp": "2026-12-21T15:21:20.000000Z",
+    "data": "0x",
+    "decoded": {
+     "abi": {
+      "anonymous": false,
+      "inputs": [
+       {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "role",
+        "type": "bytes32"
+       },
+       {
+        "indexed": true,
+        "internalType": "address",
+        "name": "account",
+        "type": "address"
+       },
+       {
+        "indexed": true,
+        "internalType": "address",
+        "name": "sender",
+        "type": "address"
+       }
+      ],
+      "name": "RoleGranted",
+      "type": "event"
+     },
+     "method_call": "RoleGranted(bytes32 indexed role, address indexed account, address indexed sender)",
+     "method_id": "2f878811",
+     "parameters": [
+      {
+       "indexed": true,
+       "name": "role",
+       "type": "bytes32",
+       "value": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+       "indexed": true,
+       "name": "account",
+       "type": "address",
+       "value": "0xd1d5A06689078B8E4363ca287976Fc046B48fA46"
+      },
+      {
+       "indexed": true,
+       "name": "sender",
+       "type": "address",
+       "value": "0x77B324fAF76c4f09a41CA3963E94b5A7289e59f8"
+      }
+     ]
+    },
+    "index": 0,
+    "smart_contract": {
+     "ens_domain_name": null,
+     "hash": "0xF8B11Cdf9bC48F3308baf2CA8B2e812b8F5c8fD6",
+     "implementations": [],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": null,
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "topics": [
+     "0x2f8788117e7eff1d82e926ec794901d17c78024a50270940304540a733656f0d",
+     "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "0x000000000000000000000000d1d5a06689078b8e4363ca287976fc046b48fa46",
+     "0x00000000000000000000000077b324faf76c4f09a41ca3963e94b5a7289e59f8"
+    ],
+    "transaction_hash": "0x049387c0e4282a8dfee344c7936d8a76f60983365ed30f336ec241a64338cef2"
+   },
+   {
+    "address": {
+     "ens_domain_name": null,
+     "hash": "0xF8B11Cdf9bC48F3308baf2CA8B2e812b8F5c8fD6",
+     "implementations": [],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": "EnygmaDvp",
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "block_hash": "0x9c4d9686a5bcf38972d733f40f593d6b775582efe1488ba7b9d8f08d0d5dbc90",
+    "block_number": 29600048,
+    "block_timestamp": "2026-12-21T15:21:16.000000Z",
+    "data": "0x",
+    "decoded": {
+     "abi": {
+      "anonymous": false,
+      "inputs": [
+       {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "role",
+        "type": "bytes32"
+       },
+       {
+        "indexed": true,
+        "internalType": "address",
+        "name": "account",
+        "type": "address"
+       },
+       {
+        "indexed": true,
+        "internalType": "address",
+        "name": "sender",
+        "type": "address"
+       }
+      ],
+      "name": "RoleGranted",
+      "type": "event"
+     },
+     "method_call": "RoleGranted(bytes32 indexed role, address indexed account, address indexed sender)",
+     "method_id": "2f878811",
+     "parameters": [
+      {
+       "indexed": true,
+       "name": "role",
+       "type": "bytes32",
+       "value": "0xef9601d24635ad31384c7350515a0fc1278494eeac14501e1be3d265f369a3be"
+      },
+      {
+       "indexed": true,
+       "name": "account",
+       "type": "address",
+       "value": "0xd1d5A06689078B8E4363ca287976Fc046B48fA46"
+      },
+      {
+       "indexed": true,
+       "name": "sender",
+       "type": "address",
+       "value": "0x77B324fAF76c4f09a41CA3963E94b5A7289e59f8"
+      }
+     ]
+    },
+    "index": 0,
+    "smart_contract": {
+     "ens_domain_name": null,
+     "hash": "0xF8B11Cdf9bC48F3308baf2CA8B2e812b8F5c8fD6",
+     "implementations": [],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": null,
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "topics": [
+     "0x2f8788117e7eff1d82e926ec794901d17c78024a50270940304540a733656f0d",
+     "0xef9601d24635ad31384c7350515a0fc1278494eeac14501e1be3d265f369a3be",
+     "0x000000000000000000000000d1d5a06689078b8e4363ca287976fc046b48fa46",
+     "0x00000000000000000000000077b324faf76c4f09a41ca3963e94b5a7289e59f8"
+    ],
+    "transaction_hash": "0x8b472bfcf081fbf60369b3205bc9fdbbb5819da464faa7427182c0947b22c34a"
+   },
+   {
+    "address": {
+     "ens_domain_name": null,
+     "hash": "0xF8B11Cdf9bC48F3308baf2CA8B2e812b8F5c8fD6",
+     "implementations": [],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": "EnygmaDvp",
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "block_hash": "0x4eb9698970d5a5cabe05cd3299ba95cb5601bcd37fafb41469eb00b74cae7ac3",
+    "block_number": 29599691,
+    "block_timestamp": "2026-12-21T15:18:00.000000Z",
+    "data": "0x",
+    "decoded": {
+     "abi": {
+      "anonymous": false,
+      "inputs": [
+       {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "role",
+        "type": "bytes32"
+       },
+       {
+        "indexed": true,
+        "internalType": "address",
+        "name": "account",
+        "type": "address"
+       },
+       {
+        "indexed": true,
+        "internalType": "address",
+        "name": "sender",
+        "type": "address"
+       }
+      ],
+      "name": "RoleGranted",
+      "type": "event"
+     },
+     "method_call": "RoleGranted(bytes32 indexed role, address indexed account, address indexed sender)",
+     "method_id": "2f878811",
+     "parameters": [
+      {
+       "indexed": true,
+       "name": "role",
+       "type": "bytes32",
+       "value": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+       "indexed": true,
+       "name": "account",
+       "type": "address",
+       "value": "0x77B324fAF76c4f09a41CA3963E94b5A7289e59f8"
+      },
+      {
+       "indexed": true,
+       "name": "sender",
+       "type": "address",
+       "value": "0x77B324fAF76c4f09a41CA3963E94b5A7289e59f8"
+      }
+     ]
+    },
+    "index": 1,
+    "smart_contract": null,
+    "topics": [
+     "0x2f8788117e7eff1d82e926ec794901d17c78024a50270940304540a733656f0d",
+     "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "0x00000000000000000000000077b324faf76c4f09a41ca3963e94b5a7289e59f8",
+     "0x00000000000000000000000077b324faf76c4f09a41ca3963e94b5a7289e59f8"
+    ],
+    "transaction_hash": "0x96546adb3eb11dd91ff92522306a96e0a6a020926c16bfa350bd076a6c7d4c5d"
+   },
+   {
+    "address": {
+     "ens_domain_name": null,
+     "hash": "0xF8B11Cdf9bC48F3308baf2CA8B2e812b8F5c8fD6",
+     "implementations": [],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": "EnygmaDvp",
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "block_hash": "0x4eb9698970d5a5cabe05cd3299ba95cb5601bcd37fafb41469eb00b74cae7ac3",
+    "block_number": 29599691,
+    "block_timestamp": "2026-12-21T15:18:00.000000Z",
+    "data": "0x",
+    "decoded": {
+     "abi": {
+      "anonymous": false,
+      "inputs": [
+       {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "role",
+        "type": "bytes32"
+       },
+       {
+        "indexed": true,
+        "internalType": "address",
+        "name": "account",
+        "type": "address"
+       },
+       {
+        "indexed": true,
+        "internalType": "address",
+        "name": "sender",
+        "type": "address"
+       }
+      ],
+      "name": "RoleGranted",
+      "type": "event"
+     },
+     "method_call": "RoleGranted(bytes32 indexed role, address indexed account, address indexed sender)",
+     "method_id": "2f878811",
+     "parameters": [
+      {
+       "indexed": true,
+       "name": "role",
+       "type": "bytes32",
+       "value": "0xef9601d24635ad31384c7350515a0fc1278494eeac14501e1be3d265f369a3be"
+      },
+      {
+       "indexed": true,
+       "name": "account",
+       "type": "address",
+       "value": "0x77B324fAF76c4f09a41CA3963E94b5A7289e59f8"
+      },
+      {
+       "indexed": true,
+       "name": "sender",
+       "type": "address",
+       "value": "0x77B324fAF76c4f09a41CA3963E94b5A7289e59f8"
+      }
+     ]
+    },
+    "index": 0,
+    "smart_contract": null,
+    "topics": [
+     "0x2f8788117e7eff1d82e926ec794901d17c78024a50270940304540a733656f0d",
+     "0xef9601d24635ad31384c7350515a0fc1278494eeac14501e1be3d265f369a3be",
+     "0x00000000000000000000000077b324faf76c4f09a41ca3963e94b5a7289e59f8",
+     "0x00000000000000000000000077b324faf76c4f09a41ca3963e94b5a7289e59f8"
+    ],
+    "transaction_hash": "0x96546adb3eb11dd91ff92522306a96e0a6a020926c16bfa350bd076a6c7d4c5d"
+   }
+  ],
+  "next_page_params": null
+ },
+ "error": null
+}
