@@ -1,0 +1,1583 @@
+{
+ "url": "https://testnet-explorer.rayls.com/api/v2/transactions/0xe4820eb103c9e3fca177e7355ea5addcaeaa73c5509d64d110d0d2f8faa784ad/logs",
+ "body": null,
+ "response": {
+  "items": [
+   {
+    "address": {
+     "ens_domain_name": null,
+     "hash": "0x6769A5A6f405861f4493ec8dFfedd13ad1a56f3A",
+     "implementations": [],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": "SignedRlsRate",
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "block_hash": "0xc8aae53fc43df5db397603166f5dda6e8e3e9278d94e76f81eed10a632040518",
+    "block_number": 29961194,
+    "block_timestamp": "2026-12-23T22:19:23.000000Z",
+    "data": "0x00000000000000000000000000000000000000000000003635c9adc5dea00000000000000000000000000000000000000000000000000038b4d171c8843b12f4000000000000000000000000000000000000000000000000000000006b2c48b7",
+    "decoded": {
+     "abi": {
+      "anonymous": false,
+      "inputs": [
+       {
+        "indexed": true,
+        "internalType": "address",
+        "name": "signer",
+        "type": "address"
+       },
+       {
+        "indexed": false,
+        "internalType": "uint256",
+        "name": "rate",
+        "type": "uint256"
+       },
+       {
+        "indexed": false,
+        "internalType": "uint256",
+        "name": "signedRate",
+        "type": "uint256"
+       },
+       {
+        "indexed": false,
+        "internalType": "uint256",
+        "name": "timestamp",
+        "type": "uint256"
+       }
+      ],
+      "name": "PriceUsed",
+      "type": "event"
+     },
+     "method_call": "PriceUsed(address indexed signer, uint256 rate, uint256 signedRate, uint256 timestamp)",
+     "method_id": "d3320c8e",
+     "parameters": [
+      {
+       "indexed": true,
+       "name": "signer",
+       "type": "address",
+       "value": "0x0B5d2D03449DF2D00eBeFefe0b010C2fF02Fcb0A"
+      },
+      {
+       "indexed": false,
+       "name": "rate",
+       "type": "uint256",
+       "value": "1000000000000000000000"
+      },
+      {
+       "indexed": false,
+       "name": "signedRate",
+       "type": "uint256",
+       "value": "1046046988430720307956"
+      },
+      {
+       "indexed": false,
+       "name": "timestamp",
+       "type": "uint256",
+       "value": "1798064311"
+      }
+     ]
+    },
+    "index": 0,
+    "smart_contract": {
+     "ens_domain_name": null,
+     "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+     "implementations": [],
+     "is_contract": false,
+     "is_scam": false,
+     "is_verified": null,
+     "metadata": null,
+     "name": null,
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "topics": [
+     "0xd3320c8ea6d3c2fa06ab8fa657c0ec5aab6c41a7d0e729d106c6b400fa20109b",
+     "0x0000000000000000000000000b5d2d03449df2d00ebefefe0b010c2ff02fcb0a",
+     null,
+     null
+    ],
+    "transaction_hash": "0xe4820eb103c9e3fca177e7355ea5addcaeaa73c5509d64d110d0d2f8faa784ad"
+   },
+   {
+    "address": {
+     "ens_domain_name": null,
+     "hash": "0x9C5Ad5e5Ea5b5910E7fD1E1CC7b70ce0e4bF06c2",
+     "implementations": [
+      {
+       "address_hash": "0x937471B6aCDaD0c77d6874D0546d6009e09CD3f0",
+       "name": "SharedVault"
+      }
+     ],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": "SharedVaultProxy",
+     "private_tags": [],
+     "proxy_type": "eip1967",
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "block_hash": "0xc8aae53fc43df5db397603166f5dda6e8e3e9278d94e76f81eed10a632040518",
+    "block_number": 29961194,
+    "block_timestamp": "2026-12-23T22:19:23.000000Z",
+    "data": "0x",
+    "decoded": {
+     "abi": {
+      "anonymous": false,
+      "inputs": [
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "vaultId",
+        "type": "uint256"
+       },
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "treeNumber",
+        "type": "uint256"
+       },
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "nullifier",
+        "type": "uint256"
+       }
+      ],
+      "name": "CoinUnlocked",
+      "type": "event"
+     },
+     "method_call": "CoinUnlocked(uint256 indexed vaultId, uint256 indexed treeNumber, uint256 indexed nullifier)",
+     "method_id": "99565704",
+     "parameters": [
+      {
+       "indexed": true,
+       "name": "vaultId",
+       "type": "uint256",
+       "value": "2"
+      },
+      {
+       "indexed": true,
+       "name": "treeNumber",
+       "type": "uint256",
+       "value": "0"
+      },
+      {
+       "indexed": true,
+       "name": "nullifier",
+       "type": "uint256",
+       "value": "1019172081194043784473506624182064987360662723016805310539515688040263849634"
+      }
+     ]
+    },
+    "index": 1,
+    "smart_contract": {
+     "ens_domain_name": null,
+     "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+     "implementations": [],
+     "is_contract": false,
+     "is_scam": false,
+     "is_verified": null,
+     "metadata": null,
+     "name": null,
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "topics": [
+     "0x99565704f398859b97f9b53066e321c61c6bbdf4176848e0180528b79257b9a0",
+     "0x0000000000000000000000000000000000000000000000000000000000000002",
+     "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "0x0240d4b98590a70bb9eeb298ca54768ccb861ce1212a84826273e2dfe12416a2"
+    ],
+    "transaction_hash": "0xe4820eb103c9e3fca177e7355ea5addcaeaa73c5509d64d110d0d2f8faa784ad"
+   },
+   {
+    "address": {
+     "ens_domain_name": null,
+     "hash": "0x9C5Ad5e5Ea5b5910E7fD1E1CC7b70ce0e4bF06c2",
+     "implementations": [
+      {
+       "address_hash": "0x937471B6aCDaD0c77d6874D0546d6009e09CD3f0",
+       "name": "SharedVault"
+      }
+     ],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": "SharedVaultProxy",
+     "private_tags": [],
+     "proxy_type": "eip1967",
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "block_hash": "0xc8aae53fc43df5db397603166f5dda6e8e3e9278d94e76f81eed10a632040518",
+    "block_number": 29961194,
+    "block_timestamp": "2026-12-23T22:19:23.000000Z",
+    "data": "0x",
+    "decoded": {
+     "abi": {
+      "anonymous": false,
+      "inputs": [
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "vaultId",
+        "type": "uint256"
+       },
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "treeNumber",
+        "type": "uint256"
+       },
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "nullifier",
+        "type": "uint256"
+       }
+      ],
+      "name": "Nullifier",
+      "type": "event"
+     },
+     "method_call": "Nullifier(uint256 indexed vaultId, uint256 indexed treeNumber, uint256 indexed nullifier)",
+     "method_id": "437885c0",
+     "parameters": [
+      {
+       "indexed": true,
+       "name": "vaultId",
+       "type": "uint256",
+       "value": "2"
+      },
+      {
+       "indexed": true,
+       "name": "treeNumber",
+       "type": "uint256",
+       "value": "0"
+      },
+      {
+       "indexed": true,
+       "name": "nullifier",
+       "type": "uint256",
+       "value": "1019172081194043784473506624182064987360662723016805310539515688040263849634"
+      }
+     ]
+    },
+    "index": 2,
+    "smart_contract": {
+     "ens_domain_name": null,
+     "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+     "implementations": [],
+     "is_contract": false,
+     "is_scam": false,
+     "is_verified": null,
+     "metadata": null,
+     "name": null,
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "topics": [
+     "0x437885c05eacc89ce854c46fbeb8290d4c624ea6b561c7a784d86bb5369b2ea3",
+     "0x0000000000000000000000000000000000000000000000000000000000000002",
+     "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "0x0240d4b98590a70bb9eeb298ca54768ccb861ce1212a84826273e2dfe12416a2"
+    ],
+    "transaction_hash": "0xe4820eb103c9e3fca177e7355ea5addcaeaa73c5509d64d110d0d2f8faa784ad"
+   },
+   {
+    "address": {
+     "ens_domain_name": null,
+     "hash": "0x9C5Ad5e5Ea5b5910E7fD1E1CC7b70ce0e4bF06c2",
+     "implementations": [
+      {
+       "address_hash": "0x937471B6aCDaD0c77d6874D0546d6009e09CD3f0",
+       "name": "SharedVault"
+      }
+     ],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": "SharedVaultProxy",
+     "private_tags": [],
+     "proxy_type": "eip1967",
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "block_hash": "0xc8aae53fc43df5db397603166f5dda6e8e3e9278d94e76f81eed10a632040518",
+    "block_number": 29961194,
+    "block_timestamp": "2026-12-23T22:19:23.000000Z",
+    "data": "0x",
+    "decoded": {
+     "abi": {
+      "anonymous": false,
+      "inputs": [
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "vaultId",
+        "type": "uint256"
+       },
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "treeNumber",
+        "type": "uint256"
+       },
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "nullifier",
+        "type": "uint256"
+       }
+      ],
+      "name": "Nullifier",
+      "type": "event"
+     },
+     "method_call": "Nullifier(uint256 indexed vaultId, uint256 indexed treeNumber, uint256 indexed nullifier)",
+     "method_id": "437885c0",
+     "parameters": [
+      {
+       "indexed": true,
+       "name": "vaultId",
+       "type": "uint256",
+       "value": "2"
+      },
+      {
+       "indexed": true,
+       "name": "treeNumber",
+       "type": "uint256",
+       "value": "0"
+      },
+      {
+       "indexed": true,
+       "name": "nullifier",
+       "type": "uint256",
+       "value": "11276044138286162756791018207528274859580345271036845346109609820745025705690"
+      }
+     ]
+    },
+    "index": 3,
+    "smart_contract": {
+     "ens_domain_name": null,
+     "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+     "implementations": [],
+     "is_contract": false,
+     "is_scam": false,
+     "is_verified": null,
+     "metadata": null,
+     "name": null,
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "topics": [
+     "0x437885c05eacc89ce854c46fbeb8290d4c624ea6b561c7a784d86bb5369b2ea3",
+     "0x0000000000000000000000000000000000000000000000000000000000000002",
+     "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "0x18ee03cabb4620554e8677d32d6543750195ac2ca341b8399b9dd4ca8abfd6da"
+    ],
+    "transaction_hash": "0xe4820eb103c9e3fca177e7355ea5addcaeaa73c5509d64d110d0d2f8faa784ad"
+   },
+   {
+    "address": {
+     "ens_domain_name": null,
+     "hash": "0x9C5Ad5e5Ea5b5910E7fD1E1CC7b70ce0e4bF06c2",
+     "implementations": [
+      {
+       "address_hash": "0x937471B6aCDaD0c77d6874D0546d6009e09CD3f0",
+       "name": "SharedVault"
+      }
+     ],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": "SharedVaultProxy",
+     "private_tags": [],
+     "proxy_type": "eip1967",
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "block_hash": "0xc8aae53fc43df5db397603166f5dda6e8e3e9278d94e76f81eed10a632040518",
+    "block_number": 29961194,
+    "block_timestamp": "2026-12-23T22:19:23.000000Z",
+    "data": "0x",
+    "decoded": {
+     "abi": {
+      "anonymous": false,
+      "inputs": [
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "vaultId",
+        "type": "uint256"
+       },
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "commitment",
+        "type": "uint256"
+       }
+      ],
+      "name": "Commitment",
+      "type": "event"
+     },
+     "method_call": "Commitment(uint256 indexed vaultId, uint256 indexed commitment)",
+     "method_id": "28ec6d3c",
+     "parameters": [
+      {
+       "indexed": true,
+       "name": "vaultId",
+       "type": "uint256",
+       "value": "2"
+      },
+      {
+       "indexed": true,
+       "name": "commitment",
+       "type": "uint256",
+       "value": "7794310489707803302326691315300125877039147764307987695525714126313165237485"
+      }
+     ]
+    },
+    "index": 4,
+    "smart_contract": {
+     "ens_domain_name": null,
+     "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+     "implementations": [],
+     "is_contract": false,
+     "is_scam": false,
+     "is_verified": null,
+     "metadata": null,
+     "name": null,
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "topics": [
+     "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4",
+     "0x0000000000000000000000000000000000000000000000000000000000000002",
+     "0x113b6c641681b5b4acbd3d934d8984832184d2dafc556ecd5bf71bb1c46d2ced",
+     null
+    ],
+    "transaction_hash": "0xe4820eb103c9e3fca177e7355ea5addcaeaa73c5509d64d110d0d2f8faa784ad"
+   },
+   {
+    "address": {
+     "ens_domain_name": null,
+     "hash": "0x9C5Ad5e5Ea5b5910E7fD1E1CC7b70ce0e4bF06c2",
+     "implementations": [
+      {
+       "address_hash": "0x937471B6aCDaD0c77d6874D0546d6009e09CD3f0",
+       "name": "SharedVault"
+      }
+     ],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": "SharedVaultProxy",
+     "private_tags": [],
+     "proxy_type": "eip1967",
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "block_hash": "0xc8aae53fc43df5db397603166f5dda6e8e3e9278d94e76f81eed10a632040518",
+    "block_number": 29961194,
+    "block_timestamp": "2026-12-23T22:19:23.000000Z",
+    "data": "0x",
+    "decoded": {
+     "abi": {
+      "anonymous": false,
+      "inputs": [
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "vaultId",
+        "type": "uint256"
+       },
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "commitment",
+        "type": "uint256"
+       }
+      ],
+      "name": "Commitment",
+      "type": "event"
+     },
+     "method_call": "Commitment(uint256 indexed vaultId, uint256 indexed commitment)",
+     "method_id": "28ec6d3c",
+     "parameters": [
+      {
+       "indexed": true,
+       "name": "vaultId",
+       "type": "uint256",
+       "value": "2"
+      },
+      {
+       "indexed": true,
+       "name": "commitment",
+       "type": "uint256",
+       "value": "13267781721511546450044949242833106092287242655977956384597852955101535608118"
+      }
+     ]
+    },
+    "index": 5,
+    "smart_contract": {
+     "ens_domain_name": null,
+     "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+     "implementations": [],
+     "is_contract": false,
+     "is_scam": false,
+     "is_verified": null,
+     "metadata": null,
+     "name": null,
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "topics": [
+     "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4",
+     "0x0000000000000000000000000000000000000000000000000000000000000002",
+     "0x1d554c5fac91035447c6928a9ebd8b269bebe911f2cdb8507be7f27cfc971d36",
+     null
+    ],
+    "transaction_hash": "0xe4820eb103c9e3fca177e7355ea5addcaeaa73c5509d64d110d0d2f8faa784ad"
+   },
+   {
+    "address": {
+     "ens_domain_name": null,
+     "hash": "0x9C5Ad5e5Ea5b5910E7fD1E1CC7b70ce0e4bF06c2",
+     "implementations": [
+      {
+       "address_hash": "0x937471B6aCDaD0c77d6874D0546d6009e09CD3f0",
+       "name": "SharedVault"
+      }
+     ],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": "SharedVaultProxy",
+     "private_tags": [],
+     "proxy_type": "eip1967",
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "block_hash": "0xc8aae53fc43df5db397603166f5dda6e8e3e9278d94e76f81eed10a632040518",
+    "block_number": 29961194,
+    "block_timestamp": "2026-12-23T22:19:23.000000Z",
+    "data": "0x",
+    "decoded": {
+     "abi": {
+      "anonymous": false,
+      "inputs": [
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "vaultId",
+        "type": "uint256"
+       },
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "commitment",
+        "type": "uint256"
+       }
+      ],
+      "name": "Commitment",
+      "type": "event"
+     },
+     "method_call": "Commitment(uint256 indexed vaultId, uint256 indexed commitment)",
+     "method_id": "28ec6d3c",
+     "parameters": [
+      {
+       "indexed": true,
+       "name": "vaultId",
+       "type": "uint256",
+       "value": "2"
+      },
+      {
+       "indexed": true,
+       "name": "commitment",
+       "type": "uint256",
+       "value": "18951830121691925085223454656712555342186111158232854651461531503141645292834"
+      }
+     ]
+    },
+    "index": 6,
+    "smart_contract": {
+     "ens_domain_name": null,
+     "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+     "implementations": [],
+     "is_contract": false,
+     "is_scam": false,
+     "is_verified": null,
+     "metadata": null,
+     "name": null,
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "topics": [
+     "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4",
+     "0x0000000000000000000000000000000000000000000000000000000000000002",
+     "0x29e65b108aa8270613b6dcf7e3cfe2980cf13e4d220779139d7cc36ef8b99522",
+     null
+    ],
+    "transaction_hash": "0xe4820eb103c9e3fca177e7355ea5addcaeaa73c5509d64d110d0d2f8faa784ad"
+   },
+   {
+    "address": {
+     "ens_domain_name": null,
+     "hash": "0x9C5Ad5e5Ea5b5910E7fD1E1CC7b70ce0e4bF06c2",
+     "implementations": [
+      {
+       "address_hash": "0x937471B6aCDaD0c77d6874D0546d6009e09CD3f0",
+       "name": "SharedVault"
+      }
+     ],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": "SharedVaultProxy",
+     "private_tags": [],
+     "proxy_type": "eip1967",
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "block_hash": "0xc8aae53fc43df5db397603166f5dda6e8e3e9278d94e76f81eed10a632040518",
+    "block_number": 29961194,
+    "block_timestamp": "2026-12-23T22:19:23.000000Z",
+    "data": "0x",
+    "decoded": {
+     "abi": {
+      "anonymous": false,
+      "inputs": [
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "vaultId",
+        "type": "uint256"
+       },
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "commitment",
+        "type": "uint256"
+       }
+      ],
+      "name": "Commitment",
+      "type": "event"
+     },
+     "method_call": "Commitment(uint256 indexed vaultId, uint256 indexed commitment)",
+     "method_id": "28ec6d3c",
+     "parameters": [
+      {
+       "indexed": true,
+       "name": "vaultId",
+       "type": "uint256",
+       "value": "2"
+      },
+      {
+       "indexed": true,
+       "name": "commitment",
+       "type": "uint256",
+       "value": "855480314621041290656784457318352408457247368971714750227042232779377912882"
+      }
+     ]
+    },
+    "index": 7,
+    "smart_contract": {
+     "ens_domain_name": null,
+     "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+     "implementations": [],
+     "is_contract": false,
+     "is_scam": false,
+     "is_verified": null,
+     "metadata": null,
+     "name": null,
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "topics": [
+     "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4",
+     "0x0000000000000000000000000000000000000000000000000000000000000002",
+     "0x01e42f4872a5e39e9de1c68c3721d090cef75ea6426fd610ce9c0235dd1eac32",
+     null
+    ],
+    "transaction_hash": "0xe4820eb103c9e3fca177e7355ea5addcaeaa73c5509d64d110d0d2f8faa784ad"
+   },
+   {
+    "address": {
+     "ens_domain_name": null,
+     "hash": "0x6980b68Ba0e43636dEcA7335360A8c2915acdd40",
+     "implementations": [],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": "RelayedPrivateSwaps",
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "block_hash": "0xc8aae53fc43df5db397603166f5dda6e8e3e9278d94e76f81eed10a632040518",
+    "block_number": 29961194,
+    "block_timestamp": "2026-12-23T22:19:23.000000Z",
+    "data": "0x000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000004a00000000000000000000000000000000000000000000000000000000000000440a2fc61d676da4bb621e24fde8a7b291936f4ffbe01e416681bee57cd68e71a1b29a947ab491ec102d46f0e7a80c19a43081a91841b58bb0b8b8a58eadc61c4e04379c86fb8c5f0c4f3bc97d79619fbc113ba61ad291ddcbc0de1f9ed16256181a0ef3edf02f2f71921a8595fdb713a46c1227b2f4839268a13e6f5cbd810e9ba6069c2787332309cf8f22a6769b351eafd80a1a028bfbfdf58cc37db82348ee6ce1ee14030a6acccd837d9ee4850f5d5bec061fa16e1091e122dfaefd24c14f557ef529144d61d2a59417b20a12221105bb281c08d977676b5547aa0bc0e46239321e6e251b1dfd6330a186461be57f2d2ab4858643e10c259fa16e97c29c21a245f2871fc6cb1906aace0264d97297f996085c8d979af990d033eef9ac902365439dc053b8e0e576e5df6da51081d03c05beeb0f7e14c97a8225c8456888f86ca6442b6994a9cdd2be7b9cf508514f7e6d31e5e83de8b1dae8322d1d7a019a17347d2bb9fb2444f360296eebe5b57c2c9a0976a545457bd7d10393d3b9bddbefbbb4151e2c2c884b718640d2941153cbe64816c9d0419796ae87daaed30f305258bba8e2ab62c8d00c171b175643a0e7b15683cf688487c03a986ef36da168240461678198ddb615929b898cfbe6ebb394b8a19b22a824866053ae387d48c03059d1de736c15454d6ad6cc3aab85fa7724fa99e420a2f3434e57d2fbbe4dad96c3a0e2caa8638cbaa9ceb33589ebeadc01c0c5532ec78553974378044f0cab05a473d593154d16b3c4a77b96e16b7b0c93928c1ecba293aa44cf16b1a989072b4302d9ca735ac28784257b5eb75e9f9ecd568cc3fbe7d06106e4be8979b41f6a1558b5b3e37c3e8eca48cf330def0e881711e37413be7bb0cff361cf47793baf267d47e0430e870590d837c9df0933a07421875fcaab3daecdb9ac23afc65cad07ae2983b31f3b4ce6b71aa91623cc19389ac6238d125aafbc37ac0057c3ba10716a56045f84c196a5ff340906ec8c4630a40dca0727b22f8ff187f4ed1388b240c42f0cd4632e86ca1decd3c39a50414b70f831e1491f36bcb1305f0828b6ae83613111bdab54bcbd287f82a51acf5f3e56fed933f93bed75ad1b44268f953dcd06d673131f1da9551ea3bd7cb4667a04bb3af3a58652efe9f5fdfe4a697fea3316a15fddcf8c806be4b52efe09443e2bb28d1920d99e158a1065d95ccefd4c972d2368eec5ea443272e54952841cb97d393faf5771318388406f54a85c5a06b14b7eccb7f91e6d96baf41d93425eb62b116aa1e64283127177f223ba58322c22b99cbb5e93e839c8857f28cf733fa998b22c9a770ff591cf6702bfaea2da0953f7784331ee752f23bc3bd4d5ffd246addf544260b90ea33f6360f627067008200feae221bd647319a01648bf224dbec59ae3cedea3ab68ccd10db268551e3579f21a48c1020a1c7052fb57b94e0c34621042c429d2070e400c36b1fdd3db95e0751e8eca1de4b305795614834f39da3bbad58650a34fb81a84b87d0f5c313000000000000000000000000000000000000000000000000000000000000006c401c3a1b49787004ef79a1e5a7cd8c7e59d656a44bc8f07281ee18670b65b8917583fd8baac8a9e465d4978971d4b012bf1ca301996651ab40fcbb9571322b5b7126d1bc4e3765e7c0eff2d042f8efaa83e8c97f2a58ebe9674b4afe692e23f45a804311ebe4a1c396f228290000000000000000000000000000000000000000",
+    "decoded": {
+     "abi": {
+      "anonymous": false,
+      "inputs": [
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "vaultId",
+        "type": "uint256"
+       },
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "commitment",
+        "type": "uint256"
+       },
+       {
+        "indexed": false,
+        "internalType": "bytes",
+        "name": "ciphertextI",
+        "type": "bytes"
+       },
+       {
+        "indexed": false,
+        "internalType": "bytes",
+        "name": "ciphertextII",
+        "type": "bytes"
+       }
+      ],
+      "name": "EncryptedNote",
+      "type": "event"
+     },
+     "method_call": "EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, bytes ciphertextII)",
+     "method_id": "3703497a",
+     "parameters": [
+      {
+       "indexed": true,
+       "name": "vaultId",
+       "type": "uint256",
+       "value": "2"
+      },
+      {
+       "indexed": true,
+       "name": "commitment",
+       "type": "uint256",
+       "value": "855480314621041290656784457318352408457247368971714750227042232779377912882"
+      },
+      {
+       "indexed": false,
+       "name": "ciphertextI",
+       "type": "bytes",
+       "value": "0xa2fc61d676da4bb621e24fde8a7b291936f4ffbe01e416681bee57cd68e71a1b29a947ab491ec102d46f0e7a80c19a43081a91841b58bb0b8b8a58eadc61c4e04379c86fb8c5f0c4f3bc97d79619fbc113ba61ad291ddcbc0de1f9ed16256181a0ef3edf02f2f71921a8595fdb713a46c1227b2f4839268a13e6f5cbd810e9ba6069c2787332309cf8f22a6769b351eafd80a1a028bfbfdf58cc37db82348ee6ce1ee14030a6acccd837d9ee4850f5d5bec061fa16e1091e122dfaefd24c14f557ef529144d61d2a59417b20a12221105bb281c08d977676b5547aa0bc0e46239321e6e251b1dfd6330a186461be57f2d2ab4858643e10c259fa16e97c29c21a245f2871fc6cb1906aace0264d97297f996085c8d979af990d033eef9ac902365439dc053b8e0e576e5df6da51081d03c05beeb0f7e14c97a8225c8456888f86ca6442b6994a9cdd2be7b9cf508514f7e6d31e5e83de8b1dae8322d1d7a019a17347d2bb9fb2444f360296eebe5b57c2c9a0976a545457bd7d10393d3b9bddbefbbb4151e2c2c884b718640d2941153cbe64816c9d0419796ae87daaed30f305258bba8e2ab62c8d00c171b175643a0e7b15683cf688487c03a986ef36da168240461678198ddb615929b898cfbe6ebb394b8a19b22a824866053ae387d48c03059d1de736c15454d6ad6cc3aab85fa7724fa99e420a2f3434e57d2fbbe4dad96c3a0e2caa8638cbaa9ceb33589ebeadc01c0c5532ec78553974378044f0cab05a473d593154d16b3c4a77b96e16b7b0c93928c1ecba293aa44cf16b1a989072b4302d9ca735ac28784257b5eb75e9f9ecd568cc3fbe7d06106e4be8979b41f6a1558b5b3e37c3e8eca48cf330def0e881711e37413be7bb0cff361cf47793baf267d47e0430e870590d837c9df0933a07421875fcaab3daecdb9ac23afc65cad07ae2983b31f3b4ce6b71aa91623cc19389ac6238d125aafbc37ac0057c3ba10716a56045f84c196a5ff340906ec8c4630a40dca0727b22f8ff187f4ed1388b240c42f0cd4632e86ca1decd3c39a50414b70f831e1491f36bcb1305f0828b6ae83613111bdab54bcbd287f82a51acf5f3e56fed933f93bed75ad1b44268f953dcd06d673131f1da9551ea3bd7cb4667a04bb3af3a58652efe9f5fdfe4a697fea3316a15fddcf8c806be4b52efe09443e2bb28d1920d99e158a1065d95ccefd4c972d2368eec5ea443272e54952841cb97d393faf5771318388406f54a85c5a06b14b7eccb7f91e6d96baf41d93425eb62b116aa1e64283127177f223ba58322c22b99cbb5e93e839c8857f28cf733fa998b22c9a770ff591cf6702bfaea2da0953f7784331ee752f23bc3bd4d5ffd246addf544260b90ea33f6360f627067008200feae221bd647319a01648bf224dbec59ae3cedea3ab68ccd10db268551e3579f21a48c1020a1c7052fb57b94e0c34621042c429d2070e400c36b1fdd3db95e0751e8eca1de4b305795614834f39da3bbad58650a34fb81a84b87d0f5c313"
+      },
+      {
+       "indexed": false,
+       "name": "ciphertextII",
+       "type": "bytes",
+       "value": "0x401c3a1b49787004ef79a1e5a7cd8c7e59d656a44bc8f07281ee18670b65b8917583fd8baac8a9e465d4978971d4b012bf1ca301996651ab40fcbb9571322b5b7126d1bc4e3765e7c0eff2d042f8efaa83e8c97f2a58ebe9674b4afe692e23f45a804311ebe4a1c396f22829"
+      }
+     ]
+    },
+    "index": 8,
+    "smart_contract": {
+     "ens_domain_name": null,
+     "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+     "implementations": [],
+     "is_contract": false,
+     "is_scam": false,
+     "is_verified": null,
+     "metadata": null,
+     "name": null,
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "topics": [
+     "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2",
+     "0x0000000000000000000000000000000000000000000000000000000000000002",
+     "0x01e42f4872a5e39e9de1c68c3721d090cef75ea6426fd610ce9c0235dd1eac32",
+     null
+    ],
+    "transaction_hash": "0xe4820eb103c9e3fca177e7355ea5addcaeaa73c5509d64d110d0d2f8faa784ad"
+   },
+   {
+    "address": {
+     "ens_domain_name": null,
+     "hash": "0x6980b68Ba0e43636dEcA7335360A8c2915acdd40",
+     "implementations": [],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": "RelayedPrivateSwaps",
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "block_hash": "0xc8aae53fc43df5db397603166f5dda6e8e3e9278d94e76f81eed10a632040518",
+    "block_number": 29961194,
+    "block_timestamp": "2026-12-23T22:19:23.000000Z",
+    "data": "0x",
+    "decoded": {
+     "abi": {
+      "anonymous": false,
+      "inputs": [
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "commitB",
+        "type": "uint256"
+       }
+      ],
+      "name": "Settled",
+      "type": "event"
+     },
+     "method_call": "Settled(uint256 indexed commitB)",
+     "method_id": "cc318359",
+     "parameters": [
+      {
+       "indexed": true,
+       "name": "commitB",
+       "type": "uint256",
+       "value": "7794310489707803302326691315300125877039147764307987695525714126313165237485"
+      }
+     ]
+    },
+    "index": 9,
+    "smart_contract": {
+     "ens_domain_name": null,
+     "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+     "implementations": [],
+     "is_contract": false,
+     "is_scam": false,
+     "is_verified": null,
+     "metadata": null,
+     "name": null,
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "topics": [
+     "0xcc3183593ff0e17b930d6f19f832ddcf865bf7ef55eb16754850c55ac447b2ad",
+     "0x113b6c641681b5b4acbd3d934d8984832184d2dafc556ecd5bf71bb1c46d2ced",
+     null,
+     null
+    ],
+    "transaction_hash": "0xe4820eb103c9e3fca177e7355ea5addcaeaa73c5509d64d110d0d2f8faa784ad"
+   },
+   {
+    "address": {
+     "ens_domain_name": null,
+     "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+     "implementations": [],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": "Erc20CoinVault",
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "block_hash": "0xc8aae53fc43df5db397603166f5dda6e8e3e9278d94e76f81eed10a632040518",
+    "block_number": 29961194,
+    "block_timestamp": "2026-12-23T22:19:23.000000Z",
+    "data": "0x",
+    "decoded": {
+     "abi": {
+      "anonymous": false,
+      "inputs": [
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "vaultId",
+        "type": "uint256"
+       },
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "treeNumber",
+        "type": "uint256"
+       },
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "nullifier",
+        "type": "uint256"
+       }
+      ],
+      "name": "Nullifier",
+      "type": "event"
+     },
+     "method_call": "Nullifier(uint256 indexed vaultId, uint256 indexed treeNumber, uint256 indexed nullifier)",
+     "method_id": "437885c0",
+     "parameters": [
+      {
+       "indexed": true,
+       "name": "vaultId",
+       "type": "uint256",
+       "value": "1"
+      },
+      {
+       "indexed": true,
+       "name": "treeNumber",
+       "type": "uint256",
+       "value": "0"
+      },
+      {
+       "indexed": true,
+       "name": "nullifier",
+       "type": "uint256",
+       "value": "10493731268486580990748469562237231583742945615152461249058747035045398991888"
+      }
+     ]
+    },
+    "index": 10,
+    "smart_contract": {
+     "ens_domain_name": null,
+     "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+     "implementations": [],
+     "is_contract": false,
+     "is_scam": false,
+     "is_verified": null,
+     "metadata": null,
+     "name": null,
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "topics": [
+     "0x437885c05eacc89ce854c46fbeb8290d4c624ea6b561c7a784d86bb5369b2ea3",
+     "0x0000000000000000000000000000000000000000000000000000000000000001",
+     "0x0000000000000000000000000000000000000000000000000000000000000000",
+     "0x17333dcda5b6552ef1de29a1023beb63387a2be64d58f20c8fa91632570e5410"
+    ],
+    "transaction_hash": "0xe4820eb103c9e3fca177e7355ea5addcaeaa73c5509d64d110d0d2f8faa784ad"
+   },
+   {
+    "address": {
+     "ens_domain_name": null,
+     "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+     "implementations": [],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": "Erc20CoinVault",
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "block_hash": "0xc8aae53fc43df5db397603166f5dda6e8e3e9278d94e76f81eed10a632040518",
+    "block_number": 29961194,
+    "block_timestamp": "2026-12-23T22:19:23.000000Z",
+    "data": "0x",
+    "decoded": {
+     "abi": {
+      "anonymous": false,
+      "inputs": [
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "vaultId",
+        "type": "uint256"
+       },
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "commitment",
+        "type": "uint256"
+       }
+      ],
+      "name": "Commitment",
+      "type": "event"
+     },
+     "method_call": "Commitment(uint256 indexed vaultId, uint256 indexed commitment)",
+     "method_id": "28ec6d3c",
+     "parameters": [
+      {
+       "indexed": true,
+       "name": "vaultId",
+       "type": "uint256",
+       "value": "1"
+      },
+      {
+       "indexed": true,
+       "name": "commitment",
+       "type": "uint256",
+       "value": "21091372323858753373229811705952336751917540610747915342312862925831665218062"
+      }
+     ]
+    },
+    "index": 11,
+    "smart_contract": {
+     "ens_domain_name": null,
+     "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+     "implementations": [],
+     "is_contract": false,
+     "is_scam": false,
+     "is_verified": null,
+     "metadata": null,
+     "name": null,
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "topics": [
+     "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4",
+     "0x0000000000000000000000000000000000000000000000000000000000000001",
+     "0x2ea14b2f803e7b6b8a1f2561a27bd142c328376bfaa5c48d416ee9e82689f20e",
+     null
+    ],
+    "transaction_hash": "0xe4820eb103c9e3fca177e7355ea5addcaeaa73c5509d64d110d0d2f8faa784ad"
+   },
+   {
+    "address": {
+     "ens_domain_name": null,
+     "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+     "implementations": [],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": "Erc20CoinVault",
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "block_hash": "0xc8aae53fc43df5db397603166f5dda6e8e3e9278d94e76f81eed10a632040518",
+    "block_number": 29961194,
+    "block_timestamp": "2026-12-23T22:19:23.000000Z",
+    "data": "0x",
+    "decoded": {
+     "abi": {
+      "anonymous": false,
+      "inputs": [
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "vaultId",
+        "type": "uint256"
+       },
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "commitment",
+        "type": "uint256"
+       }
+      ],
+      "name": "Commitment",
+      "type": "event"
+     },
+     "method_call": "Commitment(uint256 indexed vaultId, uint256 indexed commitment)",
+     "method_id": "28ec6d3c",
+     "parameters": [
+      {
+       "indexed": true,
+       "name": "vaultId",
+       "type": "uint256",
+       "value": "1"
+      },
+      {
+       "indexed": true,
+       "name": "commitment",
+       "type": "uint256",
+       "value": "17690989287399740446795708500147573465167010010825252176679826289109636600146"
+      }
+     ]
+    },
+    "index": 12,
+    "smart_contract": {
+     "ens_domain_name": null,
+     "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+     "implementations": [],
+     "is_contract": false,
+     "is_scam": false,
+     "is_verified": null,
+     "metadata": null,
+     "name": null,
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "topics": [
+     "0x28ec6d3cf0e771d5a8b44b29744de77a87c1301f68127019d5049968253913b4",
+     "0x0000000000000000000000000000000000000000000000000000000000000001",
+     "0x271cbebec403ddb65476ea1fcdab01bff7f1ca45d65232e68e118dc7e9e5d152",
+     null
+    ],
+    "transaction_hash": "0xe4820eb103c9e3fca177e7355ea5addcaeaa73c5509d64d110d0d2f8faa784ad"
+   },
+   {
+    "address": {
+     "ens_domain_name": null,
+     "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+     "implementations": [],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": "Erc20CoinVault",
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "block_hash": "0xc8aae53fc43df5db397603166f5dda6e8e3e9278d94e76f81eed10a632040518",
+    "block_number": 29961194,
+    "block_timestamp": "2026-12-23T22:19:23.000000Z",
+    "data": "0x000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000004a0000000000000000000000000000000000000000000000000000000000000044025b33901f5d995794b044728b6d4482d0d9280d6249298dac0eefbe615ac76a236718da1139b678c23c4574592027dcc178e2c48e8a699b34d330bbd5eae4ea1fa70cafa37034667599caf95aa99f8711eafd172383049016c80552a58e2e2e8fae5f548608c70aba94a4186ad0e2f7886b1c180c53d9ad666a7daf4ba07fa88983721bb0e8753953a4ae72110e4f16817bdaa07d628de35f766940a6c024d2df395af6e18a0e6cd29b6a0a86ede26d04157ac851d472f8573d2aa339f37eca2abc76becd41f02553582b8a1a010a99a148bb444c7fb6d768a63fc7fb9fb43f2d7d5f9af68d7c80b11c6db316a0508809fe2314d470d459bbd685ba807a928ac993bf17700fe1534f26d5fcee8d9d7e274a238fa2b7fec3c078a3eab1de2c17e6bec8a23e6c99c657ab453c97624e16f1e42dc450b099d641b074982bf56fe676757aa369b60e61d39a00a994494882c15225a9d9b7c19d39c23240cebaa66e6834b255de9e63cf3427693a20d8a1b815a46b171ade61946a37deac37231f45bbc4dc8be750df258e429a7729f27df2b03d1a847ab1daef8a48b50a77b73770f5839aae70447d87f635de5a8544cb9bdabfefd79199fcd38bb55b96f610e0c8af097422efd857e030c9bfbea8b2038dac6351d6132749253ee032a4bdbc2283fed96a7ce0fb0788f1da8f7e05730a99aebc3a8f84ca2a32a30933c8b45f02c5622c6e9973d27c1f16578fe795d58795c465c75b086499109c0b49f5e680f39810d484008fd48c1d094fc55993c9f0c0d324aa8851bb57252125b8a811dc446b7041cc29677d4abd224db6bcddf9b083902cc76536bf0acdd7a42e0e0b42389fdcdef2b5073a382b9c04509a6834d3f43104c94c86e7abb59a53a0203c72cafaac02d9135767244c39bf72d97f6e0a0ab0b8ec90778dc89a3a1fbe46be54bc5b866d2f4674e2be80090a2977a78c977b470d78f300cbc7c86211fbad6e052d8dc2c2ba95fb5255b9b7708ac61eb2fa914f479e88cbda6ccdce9d4cb5800dd0bbda9f517b1bb5ea2dc11f177222d7f47ef7455f9b0e5f4fa7171fbfb51c63ff727feb5c04929bed80f5459490327d4555cd0cf0921de805b57a341242ee0fc5f888139612bed65f5d66605e9746677152f8f357709c71a3395f883f93e803890c35b3689204020afd03fb30485ded0884e13445e60a0003714397f35a2779c2638e0c4495cd58e45512d7e08e53de4e4851b2013710b497d6b84d1e4eceb13ee6f7e4c23c8680238366bd8b3d8007f8485bd5e98e535eb05230a80320c7d48eb3740c3b1bcb1e1c15039ac05736d092f7f0f3142fa984d995c8ef536023992ec555af2d676006eb8e859745b8128570c2c3450f3b661eaf5889aa29fcf24b558c50423287492fc5d0b6f5996e0e9bfca469c537cb4f3c7fe9620198826a711d9915337a4478832951a6091a62a4c42a6329f74d07ffa8033219d9054a596d2b85e02e12b59e9a6b1867387f2f99edae9961dc85b6325109ceb7212e420b5a3354b000000000000000000000000000000000000000000000000000000000000006c94048b1fc4ec7f9c40fb9cea9ae4491a0e9a83eb896da566d5c84bfe1f28cd7ac97792e1c08f40b1b9cc15ba14695d3c65aeafdfe1eaed1324d14138cb60ab653fe2d0108954165b491e1c0c89511b411e2d920682121e9f37db1f037ad292aacce9c28a9d4239d16e1d24cb0000000000000000000000000000000000000000",
+    "decoded": {
+     "abi": {
+      "anonymous": false,
+      "inputs": [
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "vaultId",
+        "type": "uint256"
+       },
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "commitment",
+        "type": "uint256"
+       },
+       {
+        "indexed": false,
+        "internalType": "bytes",
+        "name": "ciphertextI",
+        "type": "bytes"
+       },
+       {
+        "indexed": false,
+        "internalType": "bytes",
+        "name": "ciphertextII",
+        "type": "bytes"
+       }
+      ],
+      "name": "EncryptedNote",
+      "type": "event"
+     },
+     "method_call": "EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, bytes ciphertextII)",
+     "method_id": "3703497a",
+     "parameters": [
+      {
+       "indexed": true,
+       "name": "vaultId",
+       "type": "uint256",
+       "value": "1"
+      },
+      {
+       "indexed": true,
+       "name": "commitment",
+       "type": "uint256",
+       "value": "21091372323858753373229811705952336751917540610747915342312862925831665218062"
+      },
+      {
+       "indexed": false,
+       "name": "ciphertextI",
+       "type": "bytes",
+       "value": "0x25b33901f5d995794b044728b6d4482d0d9280d6249298dac0eefbe615ac76a236718da1139b678c23c4574592027dcc178e2c48e8a699b34d330bbd5eae4ea1fa70cafa37034667599caf95aa99f8711eafd172383049016c80552a58e2e2e8fae5f548608c70aba94a4186ad0e2f7886b1c180c53d9ad666a7daf4ba07fa88983721bb0e8753953a4ae72110e4f16817bdaa07d628de35f766940a6c024d2df395af6e18a0e6cd29b6a0a86ede26d04157ac851d472f8573d2aa339f37eca2abc76becd41f02553582b8a1a010a99a148bb444c7fb6d768a63fc7fb9fb43f2d7d5f9af68d7c80b11c6db316a0508809fe2314d470d459bbd685ba807a928ac993bf17700fe1534f26d5fcee8d9d7e274a238fa2b7fec3c078a3eab1de2c17e6bec8a23e6c99c657ab453c97624e16f1e42dc450b099d641b074982bf56fe676757aa369b60e61d39a00a994494882c15225a9d9b7c19d39c23240cebaa66e6834b255de9e63cf3427693a20d8a1b815a46b171ade61946a37deac37231f45bbc4dc8be750df258e429a7729f27df2b03d1a847ab1daef8a48b50a77b73770f5839aae70447d87f635de5a8544cb9bdabfefd79199fcd38bb55b96f610e0c8af097422efd857e030c9bfbea8b2038dac6351d6132749253ee032a4bdbc2283fed96a7ce0fb0788f1da8f7e05730a99aebc3a8f84ca2a32a30933c8b45f02c5622c6e9973d27c1f16578fe795d58795c465c75b086499109c0b49f5e680f39810d484008fd48c1d094fc55993c9f0c0d324aa8851bb57252125b8a811dc446b7041cc29677d4abd224db6bcddf9b083902cc76536bf0acdd7a42e0e0b42389fdcdef2b5073a382b9c04509a6834d3f43104c94c86e7abb59a53a0203c72cafaac02d9135767244c39bf72d97f6e0a0ab0b8ec90778dc89a3a1fbe46be54bc5b866d2f4674e2be80090a2977a78c977b470d78f300cbc7c86211fbad6e052d8dc2c2ba95fb5255b9b7708ac61eb2fa914f479e88cbda6ccdce9d4cb5800dd0bbda9f517b1bb5ea2dc11f177222d7f47ef7455f9b0e5f4fa7171fbfb51c63ff727feb5c04929bed80f5459490327d4555cd0cf0921de805b57a341242ee0fc5f888139612bed65f5d66605e9746677152f8f357709c71a3395f883f93e803890c35b3689204020afd03fb30485ded0884e13445e60a0003714397f35a2779c2638e0c4495cd58e45512d7e08e53de4e4851b2013710b497d6b84d1e4eceb13ee6f7e4c23c8680238366bd8b3d8007f8485bd5e98e535eb05230a80320c7d48eb3740c3b1bcb1e1c15039ac05736d092f7f0f3142fa984d995c8ef536023992ec555af2d676006eb8e859745b8128570c2c3450f3b661eaf5889aa29fcf24b558c50423287492fc5d0b6f5996e0e9bfca469c537cb4f3c7fe9620198826a711d9915337a4478832951a6091a62a4c42a6329f74d07ffa8033219d9054a596d2b85e02e12b59e9a6b1867387f2f99edae9961dc85b6325109ceb7212e420b5a3354b"
+      },
+      {
+       "indexed": false,
+       "name": "ciphertextII",
+       "type": "bytes",
+       "value": "0x94048b1fc4ec7f9c40fb9cea9ae4491a0e9a83eb896da566d5c84bfe1f28cd7ac97792e1c08f40b1b9cc15ba14695d3c65aeafdfe1eaed1324d14138cb60ab653fe2d0108954165b491e1c0c89511b411e2d920682121e9f37db1f037ad292aacce9c28a9d4239d16e1d24cb"
+      }
+     ]
+    },
+    "index": 13,
+    "smart_contract": {
+     "ens_domain_name": null,
+     "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+     "implementations": [],
+     "is_contract": false,
+     "is_scam": false,
+     "is_verified": null,
+     "metadata": null,
+     "name": null,
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "topics": [
+     "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2",
+     "0x0000000000000000000000000000000000000000000000000000000000000001",
+     "0x2ea14b2f803e7b6b8a1f2561a27bd142c328376bfaa5c48d416ee9e82689f20e",
+     null
+    ],
+    "transaction_hash": "0xe4820eb103c9e3fca177e7355ea5addcaeaa73c5509d64d110d0d2f8faa784ad"
+   },
+   {
+    "address": {
+     "ens_domain_name": null,
+     "hash": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+     "implementations": [],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": "Erc20CoinVault",
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "block_hash": "0xc8aae53fc43df5db397603166f5dda6e8e3e9278d94e76f81eed10a632040518",
+    "block_number": 29961194,
+    "block_timestamp": "2026-12-23T22:19:23.000000Z",
+    "data": "0x000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000004a000000000000000000000000000000000000000000000000000000000000004404046fb23c3ebdf53dafed5772da84277cfd558ab509130c1c87e8067be5333f8a7d3ddc867e56e1c6593f782a640aaa3668a4e54ee1e542e6c2cf476b54a771940bae79ad7587f9ceb4b399a3b8efa275398316723d26c18e57ad6c214aee138b9ae214764d4384e2965e1830afa475b5ccc93d5594ac4a37a16103bb70cc75d2ac8cb264d36682ff6faec827a758117cd373462f76bcc425f20533db3812e2a690dc01899b6c013691ced39dd996af176ae1809e141c9ebd7a9dd1b2ff0a8127c9be45b9047444082df84899493d313f38cc22586caa99b2e94ef0dd354d5c70c22d7cf8502c749720fb9a096873264f21a052f616ef2dd4b89e99ce941a87bcd476e417a89648b03f0488940702d8c0dacc03ee3998663d61b5e9441223215b3ee1e89ebccdcc1fc8ca11c78638751805adc2cd61b4c390fb1868e73ffa193f8dfe81b8bcf3453e994ff7b007ba7cd3bf1c289e292ec7a207159713e2833896443eebd317a147d0457f084d80509a7575c8f8433aaef43c5280fef4124050864815b9ec0add24aee2d76ff9607093b48141dccdae5e59d6511ddc0ff2d5f406dd50c08ac093c8c75dbc1bb6b9c6916ee9a2472f3fafb2947aff9339a924ba5923ef10b634140dab5f932ac1efb1ec7d073f223e88d2123f5f92d6a8b6ce4b89b07f33c013442e0ef9f1105d7e8e73435aeb805ff4542a61606bb652df0027c5686c956da8ac9d0d71d3c03d4465079259a6c99441a63967c09a1f53356879b427feec639bfb3bbcea5dce654dd7e996798e977d6e065ef7c3a2a7c5eb8394802707d7dc81f28960ecb2dd210547369382373c6b97732be103fa0ac21643a14d606c14e301a464619e26794db429a2bf50678b30ac0d88dc7595daa2f7e8c8829efad0b3b355067c970e4c4f024f13437fb658a331db2b498ed095e927d303ff438c1fbf755d722ef9237a1ac00194a42140ac1b7fa3a1c6431a0b6ca926eb1071d9f800d50f66c3b3c31f247224c4ddadedd4c2d117544576bc3cbdc52f8574354236afb021462da2bdb743b44877328b9ca2633cd52c14794b0b1ddb4241d8e011bb89c1c2d266db36c17aa96f4cc230111ccbb08714b11e04620f007ca850848e5bc00e168f54433b44380e0281e3f813684ee2b8ea59148904164688b921cb7b5964f939779ae57fa2fa85776e2b9efd6e50ecb47d0958e1f718ea01243036eadc025fa56a0eabf3089876d64991a7ca8369e217de788bb8c5380539dd3baaeb94a724f9c7a95d3d769bee715b3217b0a26a8def4c8af6eb3ce934d31be97bb12818c29c3e7979e3d2f7ec67921d30b54c660dacd6e542b7f89e65e8b6bc14ca558463822f6552f9a7cf0d79a7d2ba32c074c6c67de1ab07ca309bfae4eed178256a9b7ed96759dc1f1e5522e8baef7d41e38c59420745984685d8be06427951c28d242883e4580e7f2235015876a43bc403d0e4b4daef08407dbc8c798bc8e82671f2dab04d4bedbfe53c2cd9f7b9805dd1d8874e7e4ac33ba965b83e5000000000000000000000000000000000000000000000000000000000000006cfceaee5bb7009c3a63e84847cacacfd2097d777378c88bab02f047549a686584de7594a0b64acdbff3eb8c54b40488b1629cbe1747b9504d9cc1a7c03631662d6ebbcb6705e304cd6fc0b8ed2f931905a1aea2894898de7c2fa516daef829f2522e03b0872e74e7731a676f90000000000000000000000000000000000000000",
+    "decoded": {
+     "abi": {
+      "anonymous": false,
+      "inputs": [
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "vaultId",
+        "type": "uint256"
+       },
+       {
+        "indexed": true,
+        "internalType": "uint256",
+        "name": "commitment",
+        "type": "uint256"
+       },
+       {
+        "indexed": false,
+        "internalType": "bytes",
+        "name": "ciphertextI",
+        "type": "bytes"
+       },
+       {
+        "indexed": false,
+        "internalType": "bytes",
+        "name": "ciphertextII",
+        "type": "bytes"
+       }
+      ],
+      "name": "EncryptedNote",
+      "type": "event"
+     },
+     "method_call": "EncryptedNote(uint256 indexed vaultId, uint256 indexed commitment, bytes ciphertextI, bytes ciphertextII)",
+     "method_id": "3703497a",
+     "parameters": [
+      {
+       "indexed": true,
+       "name": "vaultId",
+       "type": "uint256",
+       "value": "1"
+      },
+      {
+       "indexed": true,
+       "name": "commitment",
+       "type": "uint256",
+       "value": "17690989287399740446795708500147573465167010010825252176679826289109636600146"
+      },
+      {
+       "indexed": false,
+       "name": "ciphertextI",
+       "type": "bytes",
+       "value": "0x4046fb23c3ebdf53dafed5772da84277cfd558ab509130c1c87e8067be5333f8a7d3ddc867e56e1c6593f782a640aaa3668a4e54ee1e542e6c2cf476b54a771940bae79ad7587f9ceb4b399a3b8efa275398316723d26c18e57ad6c214aee138b9ae214764d4384e2965e1830afa475b5ccc93d5594ac4a37a16103bb70cc75d2ac8cb264d36682ff6faec827a758117cd373462f76bcc425f20533db3812e2a690dc01899b6c013691ced39dd996af176ae1809e141c9ebd7a9dd1b2ff0a8127c9be45b9047444082df84899493d313f38cc22586caa99b2e94ef0dd354d5c70c22d7cf8502c749720fb9a096873264f21a052f616ef2dd4b89e99ce941a87bcd476e417a89648b03f0488940702d8c0dacc03ee3998663d61b5e9441223215b3ee1e89ebccdcc1fc8ca11c78638751805adc2cd61b4c390fb1868e73ffa193f8dfe81b8bcf3453e994ff7b007ba7cd3bf1c289e292ec7a207159713e2833896443eebd317a147d0457f084d80509a7575c8f8433aaef43c5280fef4124050864815b9ec0add24aee2d76ff9607093b48141dccdae5e59d6511ddc0ff2d5f406dd50c08ac093c8c75dbc1bb6b9c6916ee9a2472f3fafb2947aff9339a924ba5923ef10b634140dab5f932ac1efb1ec7d073f223e88d2123f5f92d6a8b6ce4b89b07f33c013442e0ef9f1105d7e8e73435aeb805ff4542a61606bb652df0027c5686c956da8ac9d0d71d3c03d4465079259a6c99441a63967c09a1f53356879b427feec639bfb3bbcea5dce654dd7e996798e977d6e065ef7c3a2a7c5eb8394802707d7dc81f28960ecb2dd210547369382373c6b97732be103fa0ac21643a14d606c14e301a464619e26794db429a2bf50678b30ac0d88dc7595daa2f7e8c8829efad0b3b355067c970e4c4f024f13437fb658a331db2b498ed095e927d303ff438c1fbf755d722ef9237a1ac00194a42140ac1b7fa3a1c6431a0b6ca926eb1071d9f800d50f66c3b3c31f247224c4ddadedd4c2d117544576bc3cbdc52f8574354236afb021462da2bdb743b44877328b9ca2633cd52c14794b0b1ddb4241d8e011bb89c1c2d266db36c17aa96f4cc230111ccbb08714b11e04620f007ca850848e5bc00e168f54433b44380e0281e3f813684ee2b8ea59148904164688b921cb7b5964f939779ae57fa2fa85776e2b9efd6e50ecb47d0958e1f718ea01243036eadc025fa56a0eabf3089876d64991a7ca8369e217de788bb8c5380539dd3baaeb94a724f9c7a95d3d769bee715b3217b0a26a8def4c8af6eb3ce934d31be97bb12818c29c3e7979e3d2f7ec67921d30b54c660dacd6e542b7f89e65e8b6bc14ca558463822f6552f9a7cf0d79a7d2ba32c074c6c67de1ab07ca309bfae4eed178256a9b7ed96759dc1f1e5522e8baef7d41e38c59420745984685d8be06427951c28d242883e4580e7f2235015876a43bc403d0e4b4daef08407dbc8c798bc8e82671f2dab04d4bedbfe53c2cd9f7b9805dd1d8874e7e4ac33ba965b83e5"
+      },
+      {
+       "indexed": false,
+       "name": "ciphertextII",
+       "type": "bytes",
+       "value": "0xfceaee5bb7009c3a63e84847cacacfd2097d777378c88bab02f047549a686584de7594a0b64acdbff3eb8c54b40488b1629cbe1747b9504d9cc1a7c03631662d6ebbcb6705e304cd6fc0b8ed2f931905a1aea2894898de7c2fa516daef829f2522e03b0872e74e7731a676f9"
+      }
+     ]
+    },
+    "index": 14,
+    "smart_contract": {
+     "ens_domain_name": null,
+     "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+     "implementations": [],
+     "is_contract": false,
+     "is_scam": false,
+     "is_verified": null,
+     "metadata": null,
+     "name": null,
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "topics": [
+     "0x3703497aa5a04538e087fdf04a8711f50aa786fc6bc4bf911fc5ef5459ac34b2",
+     "0x0000000000000000000000000000000000000000000000000000000000000001",
+     "0x271cbebec403ddb65476ea1fcdab01bff7f1ca45d65232e68e118dc7e9e5d152",
+     null
+    ],
+    "transaction_hash": "0xe4820eb103c9e3fca177e7355ea5addcaeaa73c5509d64d110d0d2f8faa784ad"
+   },
+   {
+    "address": {
+     "ens_domain_name": null,
+     "hash": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+     "implementations": [
+      {
+       "address_hash": "0x07E17E17E17E17E17e17E17E17E17E17E17e17eb",
+       "name": null
+      }
+     ],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": "ERC1967Proxy",
+     "private_tags": [],
+     "proxy_type": "eip1967",
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "block_hash": "0xc8aae53fc43df5db397603166f5dda6e8e3e9278d94e76f81eed10a632040518",
+    "block_number": 29961194,
+    "block_timestamp": "2026-12-23T22:19:23.000000Z",
+    "data": "0x00000000000000000000000000000000000000000000000117c6b5300fe00000",
+    "decoded": {
+     "abi": null,
+     "method_call": "Transfer(address indexed from, address indexed to, uint256 value)",
+     "method_id": "ddf252ad",
+     "parameters": [
+      {
+       "indexed": true,
+       "name": "from",
+       "type": "address",
+       "value": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8"
+      },
+      {
+       "indexed": true,
+       "name": "to",
+       "type": "address",
+       "value": "0x71AF09966CBED4434ccA97c40Fa38B8083548B95"
+      },
+      {
+       "indexed": false,
+       "name": "value",
+       "type": "uint256",
+       "value": "20160000000000000000"
+      }
+     ]
+    },
+    "index": 15,
+    "smart_contract": {
+     "ens_domain_name": null,
+     "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+     "implementations": [],
+     "is_contract": false,
+     "is_scam": false,
+     "is_verified": null,
+     "metadata": null,
+     "name": null,
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "topics": [
+     "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+     "0x000000000000000000000000a5f0c684eb49866a9f62f901cd85f98a19da0ac8",
+     "0x00000000000000000000000071af09966cbed4434cca97c40fa38b8083548b95",
+     null
+    ],
+    "transaction_hash": "0xe4820eb103c9e3fca177e7355ea5addcaeaa73c5509d64d110d0d2f8faa784ad"
+   },
+   {
+    "address": {
+     "ens_domain_name": null,
+     "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+     "implementations": [],
+     "is_contract": true,
+     "is_scam": false,
+     "is_verified": true,
+     "metadata": null,
+     "name": "EnygmaRelay",
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "block_hash": "0xc8aae53fc43df5db397603166f5dda6e8e3e9278d94e76f81eed10a632040518",
+    "block_number": 29961194,
+    "block_timestamp": "2026-12-23T22:19:23.000000Z",
+    "data": "0x00000000000000000000000000000000000000000000000860f36d1b24600000000000000000000000000000000000000000000000000007492cb7eb1480000000000000000000000000000000000000000000000000000117c6b5300fe00000",
+    "decoded": {
+     "abi": {
+      "anonymous": false,
+      "inputs": [
+       {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "action",
+        "type": "bytes32"
+       },
+       {
+        "indexed": true,
+        "internalType": "address",
+        "name": "token",
+        "type": "address"
+       },
+       {
+        "indexed": false,
+        "internalType": "uint256",
+        "name": "amount",
+        "type": "uint256"
+       },
+       {
+        "indexed": false,
+        "internalType": "uint256",
+        "name": "relayerPart",
+        "type": "uint256"
+       },
+       {
+        "indexed": false,
+        "internalType": "uint256",
+        "name": "treasuryPart",
+        "type": "uint256"
+       }
+      ],
+      "name": "FeeSettled",
+      "type": "event"
+     },
+     "method_call": "FeeSettled(bytes32 indexed action, address indexed token, uint256 amount, uint256 relayerPart, uint256 treasuryPart)",
+     "method_id": "bac534ed",
+     "parameters": [
+      {
+       "indexed": true,
+       "name": "action",
+       "type": "bytes32",
+       "value": "0x63b61a3cd5d353d0275c0a400a17636234401ed9a211ea8a36b0f68797cf1cc0"
+      },
+      {
+       "indexed": true,
+       "name": "token",
+       "type": "address",
+       "value": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA"
+      },
+      {
+       "indexed": false,
+       "name": "amount",
+       "type": "uint256",
+       "value": "154560000000000000000"
+      },
+      {
+       "indexed": false,
+       "name": "relayerPart",
+       "type": "uint256",
+       "value": "134400000000000000000"
+      },
+      {
+       "indexed": false,
+       "name": "treasuryPart",
+       "type": "uint256",
+       "value": "20160000000000000000"
+      }
+     ]
+    },
+    "index": 16,
+    "smart_contract": {
+     "ens_domain_name": null,
+     "hash": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+     "implementations": [],
+     "is_contract": false,
+     "is_scam": false,
+     "is_verified": null,
+     "metadata": null,
+     "name": null,
+     "private_tags": [],
+     "proxy_type": null,
+     "public_tags": [],
+     "reputation": "ok",
+     "watchlist_names": []
+    },
+    "topics": [
+     "0xbac534ed273a49035167614a22829758f52abba786d3ee3f6fd577323da5ed7b",
+     "0x63b61a3cd5d353d0275c0a400a17636234401ed9a211ea8a36b0f68797cf1cc0",
+     "0x00000000000000000000000007e17e17e17e17e17e17e17e17e17e17e17e17ea",
+     null
+    ],
+    "transaction_hash": "0xe4820eb103c9e3fca177e7355ea5addcaeaa73c5509d64d110d0d2f8faa784ad"
+   }
+  ],
+  "next_page_params": null
+ },
+ "error": null
+}
